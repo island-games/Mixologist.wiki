@@ -1,6 +1,6 @@
 ### Header Menu
 
-**Create Trophy Pack **- This creates a new trophy pack.  
+**Create Trophy Pack**- This creates a new trophy pack.  
 **Save Trophy Pack** - Save the current trophy pack as a ".trophy" file.  
 **Load Trophy Pack** - Loads an existing trophy pack (".trophy") from your computer.  
 **Export Trophy Pack** - Exports the current trophy pack so it can be used in your game.  
@@ -31,3 +31,10 @@
 **Game ID** - The Game ID. This should be the same ID you use when building your app.  
 **Password** - This is the special password for your trophy pack. Hold onto this password, because you will need it when incorporating the Bartender library into your game.  
 
+
+### Additional Information
+* If you plan on incorporating a Vita Island Ice Tea into your game, you must have at least 145 points worth of trophies.  
+* The app requires at least 10 trophies to build a trophy pack that can be uploaded to the server.  
+* Each trophy must feature a name, description, and trophy image before the trophy pack can be uploaded to the server.  
+* The trophy pack must feature a game image before the pack can uploaded to the server.  
+* The trophy pack builder will export a ".dat" file. You will need to place this file in the same root of your game build (App0:).
